@@ -33,7 +33,7 @@ function clearUser() {
   });
 })();
 
-const API = 'http://localhost:3000';
+const API = 'https://truthguard-backend-23f6.onrender.com';
 
 // ── Detector page ─────────────────────────────────────────────────────────────
 const detectorForm = document.getElementById('detectorForm');
