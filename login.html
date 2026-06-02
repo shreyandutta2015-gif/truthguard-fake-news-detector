@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | TruthGuard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">TruthGuard</a>
+      <nav class="nav-links">
+        <a href="register.html">Register</a>
+        <a href="detector.html">Detector</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main class="container auth-page">
+    <section class="auth-panel">
+      <h1>Welcome back</h1>
+      <p>Sign in to continue verifying news and accessing your detection history.</p>
+      <form class="auth-form" id="loginForm">
+        <label for="loginEmail">Email address</label>
+        <input type="email" id="loginEmail" name="email" placeholder="you@example.com" required />
+
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" name="password" placeholder="Enter your password" required />
+
+        <button type="submit" class="button button-primary">Login</button>
+      </form>
+      <p class="aux-link">New here? <a href="register.html">Create an account</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer simple-footer">
+    <div class="container footer-inner">
+      <p>© 2026 TruthGuard</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

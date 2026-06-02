@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | TruthGuard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">TruthGuard</a>
+      <nav class="nav-links">
+        <a href="login.html">Login</a>
+        <a href="detector.html">Detector</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main class="container auth-page">
+    <section class="auth-panel">
+      <h1>Create your account</h1>
+      <p>Get started with your first detection and save verifications for later review.</p>
+      <form class="auth-form" id="registerForm">
+        <label for="registerName">Full name</label>
+        <input type="text" id="registerName" name="name" placeholder="Jane Doe" required />
+
+        <label for="registerEmail">Email address</label>
+        <input type="email" id="registerEmail" name="email" placeholder="you@example.com" required />
+
+        <label for="registerPassword">Password</label>
+        <input type="password" id="registerPassword" name="password" placeholder="Choose a password" required />
+
+        <label for="registerPasswordConfirm">Confirm password</label>
+        <input type="password" id="registerPasswordConfirm" name="confirmPassword" placeholder="Confirm password" required />
+
+        <button type="submit" class="button button-primary">Register</button>
+      </form>
+      <p class="aux-link">Already have an account? <a href="login.html">Login</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer simple-footer">
+    <div class="container footer-inner">
+      <p>© 2026 TruthGuard</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
