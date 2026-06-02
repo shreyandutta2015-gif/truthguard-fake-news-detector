@@ -44,22 +44,25 @@
       <section class="result-card" id="resultCard" hidden>
         <div class="result-label" id="resultLabel">Waiting for analysis</div>
         <p id="resultSummary">Submit text to receive a live prediction from the backend.</p>
+
+        <div class="confidence-bar-wrap">
+          <div class="confidence-bar-track">
+            <div class="confidence-bar-fill" id="confidenceBar"></div>
+          </div>
+        </div>
+
         <div class="result-metadata">
           <div>
             <strong>Confidence</strong>
             <p id="resultConfidence">--</p>
           </div>
           <div>
-            <strong>Category</strong>
-            <p id="resultCategory">Live API result</p>
+            <strong>Categories</strong>
+            <p id="resultCategory">--</p>
           </div>
           <div>
             <strong>Matched words</strong>
             <p id="resultWords">None</p>
-          </div>
-          <div>
-            <strong>Action</strong>
-            <p>Review source details carefully.</p>
           </div>
         </div>
       </section>
@@ -78,7 +81,7 @@
         </article>
         <article class="feature-card">
           <h3>Save reports</h3>
-          <p>Track each analysis and revisit your previous detections later.</p>
+          <p>Login to track each analysis and revisit your previous detections.</p>
         </article>
       </div>
     </section>
