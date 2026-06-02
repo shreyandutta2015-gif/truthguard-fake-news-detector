@@ -1,0 +1,100 @@
+[
+  {
+    "id": "431630be-bf46-4f16-842e-656d4362df34",
+    "userId": "fc859ed6-1f8e-4006-9f31-d2667d7926c5",
+    "snippet": "The city council approved a new budget plan on Tuesday, allocating funds for roa...",
+    "prediction": "Likely Real",
+    "confidence": 78,
+    "matchedWords": [],
+    "categories": [],
+    "date": "Jun 3, 2026",
+    "timestamp": 1780427789316
+  },
+  {
+    "id": "5514fc00-b562-4ed4-88af-d3b87d30885d",
+    "userId": "fc859ed6-1f8e-4006-9f31-d2667d7926c5",
+    "snippet": "SHOCKING: Government hiding miracle cure for cancer! Big pharma and the deep sta...",
+    "prediction": "Likely Fake",
+    "confidence": 98,
+    "matchedWords": [
+      "shocking",
+      "secret",
+      "conspiracy",
+      "government hiding",
+      "cover-up",
+      "deep state",
+      "wake up",
+      "sheeple",
+      "miracle cure",
+      "miracle",
+      "doctors hate",
+      "big pharma",
+      "guaranteed cure"
+    ],
+    "categories": [
+      "sensational",
+      "conspiracy",
+      "medical"
+    ],
+    "date": "Jun 3, 2026",
+    "timestamp": 1780427749220
+  },
+  {
+    "id": "259f728b-9024-4d31-a0f4-4fea2abff6c2",
+    "userId": "fc859ed6-1f8e-4006-9f31-d2667d7926c5",
+    "snippet": "SHOCKING: Government hiding miracle cure for cancer! Big pharma and the deep sta...",
+    "prediction": "Likely Fake",
+    "confidence": 98,
+    "matchedWords": [
+      "shocking",
+      "secret",
+      "conspiracy",
+      "government hiding",
+      "cover-up",
+      "deep state",
+      "wake up",
+      "sheeple",
+      "miracle cure",
+      "miracle",
+      "doctors hate",
+      "big pharma",
+      "guaranteed cure"
+    ],
+    "categories": [
+      "sensational",
+      "conspiracy",
+      "medical"
+    ],
+    "date": "Jun 3, 2026",
+    "timestamp": 1780427742690
+  },
+  {
+    "id": "fdec7610-ecdd-4d59-873c-6c87bf780cb4",
+    "userId": "fc859ed6-1f8e-4006-9f31-d2667d7926c5",
+    "snippet": "SHOCKING: Government hiding miracle cure for cancer! Big pharma and the deep sta...",
+    "prediction": "Likely Fake",
+    "confidence": 98,
+    "matchedWords": [
+      "shocking",
+      "secret",
+      "conspiracy",
+      "government hiding",
+      "cover-up",
+      "deep state",
+      "wake up",
+      "sheeple",
+      "miracle cure",
+      "miracle",
+      "doctors hate",
+      "big pharma",
+      "guaranteed cure"
+    ],
+    "categories": [
+      "sensational",
+      "conspiracy",
+      "medical"
+    ],
+    "date": "Jun 3, 2026",
+    "timestamp": 1780427736510
+  }
+]
