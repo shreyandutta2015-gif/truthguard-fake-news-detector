@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>History | TruthGuard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">TruthGuard</a>
+      <nav class="nav-links">
+        <a href="detector.html">Detector</a>
+        <a href="login.html">Login</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main class="container history-page">
+    <section class="panel history-panel">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">Verification history</span>
+          <h1>Review your past analyses</h1>
+          <p>Track what you checked, the verdict, and when it was analyzed.</p>
+        </div>
+        <button class="button button-secondary" id="clearHistory">Clear history</button>
+      </div>
+
+      <div class="history-controls">
+        <label>
+          Filter by outcome
+          <select id="historyFilter">
+            <option value="all">All</option>
+            <option value="true">True</option>
+            <option value="misleading">Misleading</option>
+            <option value="false">False</option>
+          </select>
+        </label>
+        <label>
+          Search text
+          <input type="search" id="historySearch" placeholder="Search your checks..." />
+        </label>
+      </div>
+
+      <div class="table-wrap">
+        <table class="history-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Snippet</th>
+              <th>Result</th>
+              <th>Confidence</th>
+            </tr>
+          </thead>
+          <tbody id="historyTableBody">
+            <tr>
+              <td>May 29, 2026</td>
+              <td>Claim about vaccine ingredients and risks</td>
+              <td><span class="tag tag-warning">Misleading</span></td>
+              <td>69%</td>
+            </tr>
+            <tr>
+              <td>May 27, 2026</td>
+              <td>Headline about election turnout</td>
+              <td><span class="tag tag-success">True</span></td>
+              <td>86%</td>
+            </tr>
+            <tr>
+              <td>May 25, 2026</td>
+              <td>Social post claiming celebrity endorsement</td>
+              <td><span class="tag tag-danger">False</span></td>
+              <td>73%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer simple-footer">
+    <div class="container footer-inner">
+      <p>© 2026 TruthGuard</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
